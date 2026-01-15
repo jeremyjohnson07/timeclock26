@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IVS Group Inc. - TimeClock</title>
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <style>
+      /* Global styles for hover effects */
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      /* Timesheet row hover effect */
+      .timesheet-row {
+        transition: background 0.15s ease, box-shadow 0.15s ease;
+      }
+      .timesheet-row:hover {
+        background: rgba(255, 255, 255, 0.08) !important;
+        box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+      }
+      /* Button hover effects */
+      button:hover {
+        opacity: 0.9;
+      }
+      button:active {
+        transform: translateY(0);
+      }
+      /* Select dropdown styling */
+      select option {
+        background: #0d0d1a;
+        color: #e0e0e0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
